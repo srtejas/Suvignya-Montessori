@@ -1,0 +1,6 @@
+{
+  "name": "Suvignya Montessori",
+  "description": "Minimalist, mobile-friendly website for Suvignya Montessori (House of Children) in Nagarabhavi, Bengaluru — featuring school programs, announcements, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
